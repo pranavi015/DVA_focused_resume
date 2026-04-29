@@ -68,19 +68,14 @@ export default function Portfolio() {
         <aside className="w-full md:w-[296px] shrink-0">
           <div className="flex flex-row md:flex-col items-center md:items-start gap-4 md:gap-0 mb-4">
             <div className="w-20 h-20 md:w-full md:max-w-[220px] md:h-auto aspect-square rounded-full border border-gh-border overflow-hidden md:mb-4">
-              {"" ? (
-                <Image
-                  src=""
-                  alt="Profile Avatar"
-                  width={220}
-                  height={220}
-                  className="w-full h-full object-cover"
-                />
-              ) : (
-                <div className="w-full h-full bg-gh-bg-sec flex items-center justify-center text-gh-muted text-xs text-center p-2">
-                  Add image path to src
-                </div>
-              )}
+              <Image
+                src="https://kommodo.ai/i/1RFiMkEbG2ayM7G34LgM"
+                alt="Profile Avatar"
+                width={220}
+                height={220}
+                className="w-full h-full object-cover"
+                priority
+              />
             </div>
             <div>
               <h1 className="text-2xl md:text-3xl font-semibold leading-tight text-gh-text">
@@ -215,6 +210,7 @@ export default function Portfolio() {
                       src={project.image}
                       alt={project.title}
                       fill
+                      sizes="(max-width: 768px) 100vw, 50vw"
                       className="object-cover group-hover:opacity-90 transition-opacity"
                     />
                   </div>
@@ -345,6 +341,7 @@ export default function Portfolio() {
                   src={selectedProject.image}
                   alt={selectedProject.title}
                   fill
+                  sizes="(max-width: 768px) 100vw, 800px"
                   className="object-cover"
                 />
               </div>
